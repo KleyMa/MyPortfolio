@@ -5,11 +5,11 @@ node_modules/
 /yarn.log*
 /pnpm-debug.log*
 
-# Salida de build de Astro (los archivos generados para produccion)
+# Salida de build de Astro
 dist/
 .astro/
 
-# Archivos de entorno (Variables de entorno)
+# Archivos de entorno
 .env
 .env.production
 .env.local
