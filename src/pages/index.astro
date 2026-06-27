@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio personal de desarrollador web">
+    <title>Jorge E. Arguello</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="container">
+            <ul class="nav-links">
+                <li><a href="#inicio" data-i18n="nav_inicio">Inicio</a></li>
+                <li><a href="#proyectos" data-i18n="nav_proyectos">Proyectos</a></li>
+                <li><a href="#contacto" data-i18n="nav_contacto">Contacto</a></li>
+            </ul>
+            <div style="display: flex; gap: 0.5rem; align-items: center;">
+                <button id="lang-toggle" class="theme-btn" aria-label="Cambiar idioma" style="display: flex; gap: 0.4rem;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 8l6 6"></path>
+                        <path d="M4 14l6-6 2-3"></path>
+                        <path d="M2 5h12"></path>
+                        <path d="M7 2h1"></path>
+                        <path d="M22 22l-5-10-5 10"></path>
+                        <path d="M14 18h6"></path>
+                    </svg>
+                    <span id="lang-text" style="font-weight: 700; font-size: 0.9rem;">EN</span>
+                </button>
+                <button id="theme-toggle" class="theme-btn" aria-label="Cambiar modo de color">
+                    <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="hidden">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <canvas id="space-canvas"></canvas>
+
+    <main>
+        <section id="inicio" class="hero container">
+            <div class="hero-content">
+                <div class="profile-placeholder">
+                    <!-- Aquí podrás agregar tu foto reemplazando el SVG por un <img>: -->
+                    <!-- <img src="ruta/a/tu/foto.jpg" alt="Jorge Arg"> -->
+                    <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                </div>
+                <div>
+                    <h1><span data-i18n="hero_hello">Hola, soy</span> <span id="typewriter-text" class="highlight"></span><span class="cursor">|</span></h1>
+                    <p data-i18n="hero_desc">Desarrollador de Software. Con experiencia en: Python, Dart y Flutter, React, Laravel, Unity y
+                        C#.
+                    </p>
+                    <a href="#proyectos" class="btn btn-primary" data-i18n="hero_btn">Ver mis proyectos</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="proyectos" class="projects-section container">
+            <h2 data-i18n="projects_title">Mis Proyectos</h2>
+            <div class="projects-grid" id="projects-container">
+                <!-- INICIO DE TARJETA DE PROYECTO -->
+                <article class="project-card">
+                    <!-- Aquí iría la imagen de tu proyecto. Cambia background por una etiqueta <img> si lo deseas -->
+                    <div class="project-image">
+                    </div>
+                    <div class="project-content">
+                        <h3>E-Commerce Minimalista</h3>
+                        <p>Plataforma de comercio electrónico con carrito de compras en tiempo real y diseño responsivo.
+                        </p>
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JS</span>
+                        </div>
+                        <a href="#" class="project-link" data-i18n="project_btn">Ver Proyecto</a>
+                    </div>
+                </article>
+                <!-- FIN DE TARJETA DE PROYECTO -->
+
+                <!-- INICIO DE TARJETA DE PROYECTO -->
+                <article class="project-card">
+                    <div class="project-image">
+                    </div>
+                    <div class="project-content">
+                        <h3>Dashboard Analítico</h3>
+                        <p>Panel de control para visualizar datos con gráficos interactivos y modo oscuro nativo.</p>
+                        <div class="tags">
+                            <span>React</span>
+                            <span>Chart.js</span>
+                        </div>
+                        <a href="#" class="project-link" data-i18n="project_btn">Ver Proyecto</a>
+                    </div>
+                </article>
+                <!-- FIN DE TARJETA DE PROYECTO -->
+            </div>
+        </section>
+    </main>
+
+    <footer id="contacto">
+        <div class="container footer-content">
+            <h2 data-i18n="footer_title">¿Trabajamos juntos?</h2>
+            <p data-i18n-html="footer_desc">Envíame un correo a <a href="mailto:[EMAIL_ADDRESS]" class="highlight">jorgeargzun26@gmail.com</a> o
+                búscame en
+                mis redes.</p>
+            <p class="copyright">&copy; 2026 Jorge Arguello.</p>
+        </div>
+    </footer>
+
+    <script src="/script.js" is:inline></script>
+</body>
+
+</html>

@@ -1,0 +1,31 @@
+# Dependencias
+node_modules/
+/npm-debug.log*
+/yarn-error.log*
+/yarn.log*
+/pnpm-debug.log*
+
+# Salida de build de Astro (los archivos generados para produccion)
+dist/
+.astro/
+
+# Archivos de entorno (Variables de entorno)
+.env
+.env.production
+.env.local
+.env.*.local
+
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editores de código / IDEs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Vercel
+.vercel/
